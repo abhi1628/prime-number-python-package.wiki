@@ -1,0 +1,1 @@
+The python package **abhiprime** is used to check whether a number is prime number or not. It is created by Abhishek Singh, ECE Department, Assistant Professor, GGITS, Jabalpur, MP, India. The module is fast and efficient. It can be used on any platform and is available for Python version 3.7 and onwards.
